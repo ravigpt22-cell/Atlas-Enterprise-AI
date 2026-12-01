@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourceManagerImpl" format="xml" multifile-model="true">
+    <data-source source="LOCAL" name="atlas_ai_84s1@dpg-dc7c65flk1mc73a6c0bg-a.ohio-postgres.render.com" uuid="30612642-a34a-4679-aa8d-62bdb0d77a20">
+      <driver-ref>postgresql</driver-ref>
+      <synchronize>true</synchronize>
+      <jdbc-driver>org.postgresql.Driver</jdbc-driver>
+      <jdbc-url>jdbc:postgresql://dpg-dc7c65flk1mc73a6c0bg-a.ohio-postgres.render.com:5432/atlas_ai_84s1</jdbc-url>
+      <working-dir>$ProjectFileDir$</working-dir>
+    </data-source>
+  </component>
+</project>
