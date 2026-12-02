@@ -4,6 +4,7 @@ version = "0.1.0"
 requires-python = ">=3.14"
 dependencies = [
     "boto3>=1.44.16",
+    "boto3-stubs~=1.44.16",
     "fastapi>=0.165.0",
     "glassflow-rius>=1.6.0",
     "httpx>=0.29.0",
